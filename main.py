@@ -1,10 +1,10 @@
 import os
 from pathlib import Path
 
-# The email round trip turns two letters into 200 words and back again.
-SETUP = "My AI expanded 'OK' to 200 words. Your AI condensed it to 'OK'."
-# The invitation goes to the equipment doing the socializing.
-KICKER = "We should let our chargers have lunch."
+# Fast drafts need deliberate typos to sound like me.
+SETUP = "My AI drafts my emails in 4 seconds. I spend 20 minutes adding typos so they sound like me."
+# Authenticity becomes self-forgery.
+KICKER = "I'm forging my own handwriting."
 LINE = f"{SETUP} {KICKER}"
 
 
